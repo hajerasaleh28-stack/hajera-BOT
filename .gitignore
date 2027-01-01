@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# API keys and secrets
+.streamlit/secrets.toml
+
+# Chat database
+chat_history.db
+
+# Environment files
+.env
